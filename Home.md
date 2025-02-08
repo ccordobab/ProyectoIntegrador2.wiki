@@ -71,3 +71,9 @@ _Personal del conjunto :_
 
 
 ### Glosario de términos
+
+
+## Sección 2. Determinación de necesidades
+
+### Requisitos funcionales
+
