@@ -30,16 +30,16 @@ _Usuarios del sistema:_
 * Personal del Conjunto: Personas que trabajen en el conjunto residencial como Guardias, personas del mantenimiento, personal del aseo, jardineros, entre otros.
 
 
-**Sistemas de Software y Hardware**
+_Sistemas de Software y Hardware_
 
-_SOFTWARE :_
+_Software :_
 
 * Backend: Django REST Framework.
 * Frontend: Flutter.
 * Base de datos: MariaDB.
 
 
-_HARDWARE :_
+_Hardware :_
 
 * Dispositivos móviles y computadoras: Para acceso de los administradores y propietarios.
 
