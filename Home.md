@@ -77,3 +77,24 @@ _Personal del conjunto :_
 
 ### Requisitos funcionales
 
+* Yo como administrador quiero poder registrar mantenimientos programados para asegurar que se realicen a tiempo.
+* Yo como administrador quiero poder recibir notificaciones de mantenimientos pendientes para evitar retrasos en las reparaciones.
+* Yo como administrador quiero poder asignar responsables a tareas de mantenimiento para llevar control de su cumplimiento.
+* Yo como administrador quiero poder registrar horarios de trabajo del personal para organizar turnos de manera eficiente.
+* Yo como administrador quiero poder aprobar permisos e incapacidades del personal para gestionar la disponibilidad del equipo.
+* Yo como empleado quiero poder solicitar permisos e incapacidades para informar mi ausencia con anticipación.
+* Yo como empleado quiero poder recibir notificaciones sobre cambios en mi turno para estar al tanto de mis responsabilidades.
+* Yo como administrador quiero poder registrar ingresos y gastos del conjunto para llevar un control financiero actualizado.
+* Yo como administrador quiero poder generar reportes financieros para analizar la salud económica del conjunto.
+* Yo como administrador quiero poder generar facturas mensuales en PDF para enviarlas a los propietarios.
+* Yo como administrador quiero poder enviar automáticamente las facturas por correo electrónico para facilitar la gestión de pagos.
+* Yo como propietario quiero poder consultar y descargar mis facturas para estar al tanto de mis pagos pendientes.
+* Yo como propietario quiero poder acceder al estado financiero del conjunto para conocer el manejo de los fondos comunes.
+* Yo como propietario quiero poder recibir notificaciones cuando se emita una nueva factura para no olvidar los pagos.
+* Yo como usuario quiero poder registrarme en el sistema con mis credenciales para acceder a mis funcionalidades según mi rol.
+* Yo como administrador quiero poder asignar permisos a los usuarios para restringir el acceso a ciertos módulos según su rol.
+* Yo como usuario quiero poder recuperar mi contraseña en caso de olvido para no perder acceso a la aplicación.
+
+
+### Exploración de antecedentes
+
