@@ -122,3 +122,11 @@ URL: https://www.properix.com/
 
 
 
+## Sección 3. User story mapping y Backlog del producto
+
+## Story mapping
+<img width="703" alt="image" src="https://github.com/user-attachments/assets/dc6e06be-c0d4-490a-adb5-add70aba4fce" />
+
+
+
+
