@@ -98,3 +98,7 @@ _Personal del conjunto :_
 
 ### Exploración de antecedentes
 
+_CondoControl_
+URL: https://www.condocontrol.com/es/
+![image](https://github.com/user-attachments/assets/b66db86c-b749-4abb-8935-b1bfc5560118)
+
