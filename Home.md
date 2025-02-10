@@ -100,5 +100,25 @@ _Personal del conjunto :_
 
 _CondoControl_
 URL: https://www.condocontrol.com/es/
-![image](https://github.com/user-attachments/assets/b66db86c-b749-4abb-8935-b1bfc5560118)
+* está más orientada a la administración eficiente y automatización de tareas específicas (facturación automática, control de mantenimientos y personal), en lugar de enfocarse en la seguridad y el acceso físico de las comunidades.
+
+
+![image](https://github.com/user-attachments/assets/c9983ce8-f68c-4f9e-8193-909380a7a449)
+![image](https://github.com/user-attachments/assets/3925a3ee-86f7-4ab0-ba2d-ff9f82ebc9e2)
+
+
+_Tu Condominio_
+URL: https://consultatucondominio.com/
+* Esta aplicacion web se enfoca principalmente en la gestión financiera, permitiendo llevar el control de ingresos y gastos del conjunto, pero carece de un enfoque fuerte en la gestión del personal y mantenimiento. Nuestra aplicación automatizará la gestión del personal (horarios, permisos, incapacidades) y tendrá un seguimiento detallado del mantenimiento, algo con que Tu Condominio no cuenta.
+
+![image](https://github.com/user-attachments/assets/c838009f-7670-4895-8f47-271686378151)
+
+
+_PROPERIX_
+URL: https://www.properix.com/
+* Esta alternativa ofrece una solución integral para propiedades horizontales, pero su aplicación móvil está menos optimizada y muchas de sus funciones  funciones solo están disponibles en la versión web, nuestra aplicación tendrá una experiencia móvil mucho más optimizada usando Flutter, permitiendo a los administradores y propietarios acceder a todas las funciones desde sus teléfonos de manera fluida. Ademas nuestra solucion cuenta con funcionalidades dirigidas a la gestion del personal con las que properix carece.
+
+![image](https://github.com/user-attachments/assets/e63eca48-80ac-44bd-973b-73652783a01c)
+
+
 
