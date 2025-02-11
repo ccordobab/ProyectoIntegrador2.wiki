@@ -167,53 +167,135 @@ Este glosario define los términos clave utilizados en el desarrollo del **Siste
 - **Turnos de Trabajo**: Horarios asignados al personal del conjunto para realizar sus funciones de mantenimiento, seguridad y limpieza.
 
 
-## Sección 2. Determinación de necesidades
+## 2. Determinación de Necesidades  
 
-### Requisitos funcionales
+### 2.1 Requisitos Funcionales  
 
-* Yo como administrador quiero poder registrar mantenimientos programados para asegurar que se realicen a tiempo.
-* Yo como administrador quiero poder recibir notificaciones de mantenimientos pendientes para evitar retrasos en las reparaciones.
-* Yo como administrador quiero poder asignar responsables a tareas de mantenimiento para llevar control de su cumplimiento.
-* Yo como administrador quiero poder registrar horarios de trabajo del personal para organizar turnos de manera eficiente.
-* Yo como administrador quiero poder aprobar permisos e incapacidades del personal para gestionar la disponibilidad del equipo.
-* Yo como empleado quiero poder solicitar permisos e incapacidades para informar mi ausencia con anticipación.
-* Yo como empleado quiero poder recibir notificaciones sobre cambios en mi turno para estar al tanto de mis responsabilidades.
-* Yo como administrador quiero poder registrar ingresos y gastos del conjunto para llevar un control financiero actualizado.
-* Yo como administrador quiero poder generar reportes financieros para analizar la salud económica del conjunto.
-* Yo como administrador quiero poder generar facturas mensuales en PDF para enviarlas a los propietarios.
-* Yo como administrador quiero poder enviar automáticamente las facturas por correo electrónico para facilitar la gestión de pagos.
-* Yo como propietario quiero poder consultar y descargar mis facturas para estar al tanto de mis pagos pendientes.
-* Yo como propietario quiero poder acceder al estado financiero del conjunto para conocer el manejo de los fondos comunes.
-* Yo como propietario quiero poder recibir notificaciones cuando se emita una nueva factura para no olvidar los pagos.
-* Yo como usuario quiero poder registrarme en el sistema con mis credenciales para acceder a mis funcionalidades según mi rol.
-* Yo como administrador quiero poder asignar permisos a los usuarios para restringir el acceso a ciertos módulos según su rol.
-* Yo como usuario quiero poder recuperar mi contraseña en caso de olvido para no perder acceso a la aplicación.
+Para la determinación de los requisitos funcionales, se emplearon técnicas de **Elicitación de Requerimientos** con el objetivo de comprender y documentar las necesidades de los usuarios del sistema.  
 
+#### **Técnicas Utilizadas**  
+Se emplearon las siguientes técnicas para la obtención de los requerimientos:  
 
-### Exploración de antecedentes
+1. **Entrevistas con Usuarios Clave:** Se realizaron reuniones con **administradores de conjuntos residenciales** y **personal operativo** para identificar sus necesidades y dificultades actuales.  
+2. **Observación Directa:** Se analizaron los procesos administrativos existentes para detectar ineficiencias y oportunidades de mejora.  
+3. **Análisis de Documentación:** Se revisaron registros manuales y formatos utilizados actualmente en la administración de conjuntos.  
 
-_CondoControl_
-URL: https://www.condocontrol.com/es/
-* está más orientada a la administración eficiente y automatización de tareas específicas (facturación automática, control de mantenimientos y personal), en lugar de enfocarse en la seguridad y el acceso físico de las comunidades.
+#### **Participantes en la Elicitación**  
+- **Administrador del Conjunto:** Responsable de la gestión del conjunto residencial.  
+- **Propietarios de Apartamentos:** Dueños de las propiedades que interactúan con el sistema.  
+- **Personal del Conjunto:** Empleados encargados del mantenimiento, seguridad y aseo.  
+- **Desarrolladores del Proyecto:** Encargados de analizar y documentar los requisitos.  
 
+### Requisitos Funcionales del Sistema  
 
-![image](https://github.com/user-attachments/assets/c9983ce8-f68c-4f9e-8193-909380a7a449)
-![image](https://github.com/user-attachments/assets/3925a3ee-86f7-4ab0-ba2d-ff9f82ebc9e2)
+A continuación, se presentan los requisitos funcionales estructurados en **historias de usuario** para reflejar la interacción con el sistema.  
 
+#### **Mantenimiento y Gestión de Infraestructura**  
+- Yo como **administrador** quiero poder **registrar mantenimientos programados** para asegurar que se realicen a tiempo.  
+- Yo como **administrador** quiero poder **recibir notificaciones de mantenimientos pendientes** para evitar retrasos en las reparaciones.  
+- Yo como **administrador** quiero poder **asignar responsables a tareas de mantenimiento** para llevar control de su cumplimiento.  
 
-_Tu Condominio_
-URL: https://consultatucondominio.com/
-* Esta aplicacion web se enfoca principalmente en la gestión financiera, permitiendo llevar el control de ingresos y gastos del conjunto, pero carece de un enfoque fuerte en la gestión del personal y mantenimiento. Nuestra aplicación automatizará la gestión del personal (horarios, permisos, incapacidades) y tendrá un seguimiento detallado del mantenimiento, algo con que Tu Condominio no cuenta.
+#### **Gestión del Personal**  
+- Yo como **administrador** quiero poder **registrar horarios de trabajo del personal** para organizar turnos de manera eficiente.  
+- Yo como **administrador** quiero poder **aprobar permisos e incapacidades del personal** para gestionar la disponibilidad del equipo.  
+- Yo como **empleado** quiero poder **solicitar permisos e incapacidades** para informar mi ausencia con anticipación.  
+- Yo como **empleado** quiero poder **recibir notificaciones sobre cambios en mi turno** para estar al tanto de mis responsabilidades.  
 
-![image](https://github.com/user-attachments/assets/c838009f-7670-4895-8f47-271686378151)
+#### **Gestión Financiera y Facturación**  
+- Yo como **administrador** quiero poder **registrar ingresos y gastos del conjunto** para llevar un control financiero actualizado.  
+- Yo como **administrador** quiero poder **generar reportes financieros** para analizar la salud económica del conjunto.  
+- Yo como **administrador** quiero poder **generar facturas mensuales en PDF** para enviarlas a los propietarios.  
+- Yo como **administrador** quiero poder **enviar automáticamente las facturas por correo electrónico** para facilitar la gestión de pagos.  
+- Yo como **propietario** quiero poder **consultar y descargar mis facturas** para estar al tanto de mis pagos pendientes.  
+- Yo como **propietario** quiero poder **acceder al estado financiero del conjunto** para conocer el manejo de los fondos comunes.  
+- Yo como **propietario** quiero poder **recibir notificaciones cuando se emita una nueva factura** para no olvidar los pagos.  
 
+#### **Gestión de Usuarios y Accesos**  
+- Yo como **usuario** quiero poder **registrarme en el sistema con mis credenciales** para acceder a mis funcionalidades según mi rol.  
+- Yo como **administrador** quiero poder **asignar permisos a los usuarios** para restringir el acceso a ciertos módulos según su rol.  
+- Yo como **usuario** quiero poder **recuperar mi contraseña en caso de olvido** para no perder acceso a la aplicación.  
+- Yo como **administrador** quiero poder **gestionar los roles y permisos de los usuarios** para definir qué acciones pueden realizar en la plataforma.  
 
-_PROPERIX_
-URL: https://www.properix.com/
-* Esta alternativa ofrece una solución integral para propiedades horizontales, pero su aplicación móvil está menos optimizada y muchas de sus funciones  funciones solo están disponibles en la versión web, nuestra aplicación tendrá una experiencia móvil mucho más optimizada usando Flutter, permitiendo a los administradores y propietarios acceder a todas las funciones desde sus teléfonos de manera fluida. Ademas nuestra solucion cuenta con funcionalidades dirigidas a la gestion del personal con las que properix carece.
+#### **Gestión de Reservas de Áreas Comunes**  
+- Yo como **propietario o residente** quiero poder **reservar áreas comunes** como salones sociales o parques para eventos.  
+- Yo como **administrador** quiero poder **aprobar o rechazar solicitudes de reserva** para garantizar una correcta administración.  
+- Yo como **propietario o residente** quiero **recibir confirmación de reserva por notificación y correo** para asegurar mi solicitud.  
 
-![image](https://github.com/user-attachments/assets/e63eca48-80ac-44bd-973b-73652783a01c)
+#### **Gestión de Quejas y Reclamos**  
+- Yo como **propietario o residente** quiero poder **enviar quejas y reclamos** a la administración para reportar problemas en el conjunto.  
+- Yo como **administrador** quiero poder **gestionar y dar respuesta a quejas y reclamos** de los residentes de manera organizada.  
+- Yo como **propietario o residente** quiero **hacer seguimiento al estado de mis quejas** para verificar su resolución.  
 
+#### **Notificaciones y Comunicación**  
+- Yo como **usuario** quiero recibir **notificaciones en tiempo real** sobre pagos, eventos y novedades del conjunto.  
+- Yo como **administrador** quiero poder **enviar comunicados masivos a todos los residentes** para mantenerlos informados.  
+- Yo como **usuario** quiero poder **chatear con la administración** para resolver dudas o hacer consultas rápidas.  
+
+---
+
+### Evidencias de la Elicitación de Requerimientos  
+
+Para respaldar el proceso de recopilación de requerimientos, se adjuntan las siguientes evidencias:  
+
+1. **Notas de reuniones con administradores y propietarios** _(Archivo adjunto: reuniones.pdf)_.  
+2. **Resultados de encuestas a residentes y empleados** _(Archivo adjunto: encuestas.xlsx)_.  
+3. **Análisis de documentos utilizados en la administración actual** _(Archivo adjunto: formatos_actuales.pdf)_.  
+4. **Casos de uso y diagramas de requerimientos** _(Archivo adjunto: casos_de_uso.png)_.  
+
+### 2.2 Exploración de antecedentes
+
+En esta sección se presentan tres aplicaciones existentes que ofrecen funcionalidades similares a las planeadas en nuestro proyecto. Se analiza su enfoque, características principales y las diferencias clave con respecto a nuestra solución.
+
+---
+
+## **1. CondoControl**
+**URL:** [https://www.condocontrol.com/es/](https://www.condocontrol.com/es/)  
+
+### **Descripción**  
+CondoControl es una plataforma que ofrece herramientas para la administración eficiente de propiedades horizontales. Se especializa en la automatización de tareas como facturación, mantenimiento y gestión de personal.  
+
+### **Diferencias con Nuestro Proyecto**  
+✔ **Mayor enfoque en la automatización de tareas** (facturación automática, control de mantenimientos y personal).  
+✔ No cuenta con una **gestión integral del personal** con horarios y permisos automatizados.  
+✔ Nuestra aplicación ofrecerá **una experiencia móvil optimizada** con Flutter, mientras que CondoControl tiene una interfaz más enfocada en la web.  
+
+### **Capturas de pantalla**  
+![image](https://github.com/user-attachments/assets/c9983ce8-f68c-4f9e-8193-909380a7a449)  
+![image](https://github.com/user-attachments/assets/3925a3ee-86f7-4ab0-ba2d-ff9f82ebc9e2)  
+
+---
+
+## **2. Tu Condominio**
+**URL:** [https://consultatucondominio.com/](https://consultatucondominio.com/)  
+
+### **Descripción**  
+Tu Condominio es una aplicación enfocada en la gestión financiera de conjuntos residenciales. Permite llevar control de ingresos, egresos y generar reportes financieros detallados.  
+
+### **Diferencias con Nuestro Proyecto**  
+✔ Está centrada en **gestión financiera**, pero carece de herramientas para la administración del personal y mantenimiento.  
+✔ Nuestra aplicación incluirá **seguimiento de mantenimiento**, **gestión de turnos y permisos del personal**, y **automatización de reportes de mantenimiento**, funcionalidades con las que Tu Condominio no cuenta.  
+✔ Nuestro sistema ofrecerá **notificaciones en tiempo real**, algo limitado en Tu Condominio.  
+
+### **Captura de pantalla**  
+![image](https://github.com/user-attachments/assets/c838009f-7670-4895-8f47-271686378151)  
+
+---
+
+## **3. Properix**
+**URL:** [https://www.properix.com/](https://www.properix.com/)  
+
+### **Descripción**  
+Properix es una solución integral para la gestión de propiedades horizontales, combinando herramientas de administración financiera y comunicación con los residentes.  
+
+### **Diferencias con Nuestro Proyecto**  
+✔ Su **aplicación móvil no está completamente optimizada**, y algunas funciones solo están disponibles en la versión web.  
+✔ Nuestro sistema, desarrollado en **Flutter**, brindará **una experiencia móvil fluida** con acceso completo a todas las funciones desde cualquier dispositivo.  
+✔ Carece de una **gestión avanzada del personal**, mientras que nuestra solución incluirá módulos específicos para **horarios, permisos y seguimiento de tareas**.  
+
+### **Captura de pantalla**  
+![image](https://github.com/user-attachments/assets/e63eca48-80ac-44bd-973b-73652783a01c)  
+
+---
 
 
 ## Sección 3. User story mapping y Backlog del producto
