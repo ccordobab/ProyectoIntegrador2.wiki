@@ -1,26 +1,44 @@
 # SPRINT 0
 
 
-##  Sección 1. Generalidades del proyecto
+##  1. Generalidades del proyecto
 
-### Descripción del problema y su solución software
+### 1.1 Descripción del Problema y su Solución Software
 
-_Problematica_: La administración de conjuntos residenciales y propiedades horizontales sigue siendo un proceso manual y poco eficiente. Los administradores dependen de registros en papel o herramientas básicas como hojas de cálculo para gestionar tareas clave, lo que genera retrasos, errores y dificultad para acceder a la información en tiempo real. Problemas comunes incluyen:
+#### **Descripción del Problema**
+La administración de conjuntos residenciales y propiedades horizontales sigue siendo un proceso manual y poco eficiente. Los administradores dependen de registros en papel o herramientas básicas como hojas de cálculo para gestionar tareas clave, lo que genera retrasos, errores y dificultad para acceder a la información en tiempo real. Problemas comunes incluyen:
 * Falta de control sobre mantenimientos y actividades pendientes del conjunto.
 * Gestión ineficiente del personal (horarios, permisos, incapacidades).
 * Registro financiero manual.
 * Inexistencia de envío de facturas mensual, generando retrasos en los pagos por parte de los propietarios.
 
-_Solucion_: Se propone una aplicación web y móvil que digitaliza la administración de conjuntos residenciales. El software permitirá:
+#### **Solución Software Propuesta**
+Se propone una aplicación web y móvil que digitaliza la administración de conjuntos residenciales. El software permitirá:
 * Gestión de pendientes y mantenimiento, asegurando el cumplimiento de tareas clave.
 * Control del personal, registrando horarios, permisos e incapacidades.
 * Manejo financiero, con seguimiento de ingresos y gastos del conjunto.
 * Automatización del envío de facturas por correo electrónico, facilitando la comunicación con los propietarios.
 
-### Personas y roles del proyecto
+## 1.2 Personas y Roles del Proyecto
 
-* Danna Carolina Mendoza Burgos (dcmendozab@eafit.edu.co)
-* Camilo Cordoba Bedoya (ccordobab@eafit.edu.co) 
+A continuación, se presenta la distribución de roles y responsabilidades del equipo de desarrollo, siguiendo la metodología **Scrum**.
+
+| Nombre                 | Correo Institucional        | Rol en el Equipo            | Descripción del Rol |
+|------------------------|---------------------------|-----------------------------|---------------------|
+| **[Camilo Cordoba Bedoya]**        | [ccordobab@eafit.edu.co]   | **Scrum Master**            | Facilita el proceso ágil, elimina impedimentos y asegura el cumplimiento de Scrum. |
+|                        |                           | **Desarrollador Backend**   | Encargado de la lógica del negocio, base de datos y servicios del sistema. |
+|                        |                           | **Administrador de Repositorio** | Responsable del control de versiones y buenas prácticas en el código. |
+| **[Danna Carolina Mendoza Burgos]**      | [dcmendozab@eafit.edu.co]   | **Arquitecto de Software**  | Diseña la estructura del software y define la arquitectura tecnológica del sistema. |
+|                        |                           | **Desarrollador Frontend**  | Diseña y desarrolla la interfaz de usuario del sistema. |
+|                        |                           | **QA Tester**               | Asegura la calidad del software mediante pruebas y validaciones. |
+| **Product Owner**      | [product.owner@ejemplo.com] | **Product Owner**           | Define y prioriza las características del producto basándose en las necesidades del usuario. |
+
+### **Explicación de la Distribución**
+Dado que el equipo es pequeño (solo dos integrantes), cada persona asume múltiples roles para abarcar todas las responsabilidades necesarias en un proyecto **Scrum**. Se ha agregado un **Product Owner** como una entidad separada para enfocarse en la definición del producto, mientras que el equipo técnico se encarga del desarrollo y la arquitectura del sistema.  
+
+Esta estructura permite que el equipo mantenga un flujo de trabajo organizado y alineado con las metodologías ágiles.
+
+
 
 ### Público objetivo y contexto
 
