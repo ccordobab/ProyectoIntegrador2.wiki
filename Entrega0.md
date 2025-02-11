@@ -1,6 +1,5 @@
 # SPRINT 0
 
-
 ##  1. Generalidades del proyecto
 
 ### 1.1 Descripción del Problema y su Solución Software
@@ -69,33 +68,103 @@ El sistema interactuará con diferentes plataformas y dispositivos para garantiz
 
 ![Imagen de WhatsApp 2025-02-10 a las 22 11 21_380a0757](https://github.com/user-attachments/assets/0b087d55-b163-487e-a989-50b1b751b424)
 
-### Descripción del proceso de interacción
+### 1.4 Descripción del Proceso de Interacción
 
-_Administrador del conjunto:_
-* Inicia sesión en la app con sus credenciales.
-* Accede al panel de administración.
-* Registra y consulta mantenimientos programados.
-* Administra horarios y registros del personal.
-* Ingresa ingresos y gastos en el sistema financiero.
-* Genera y envía facturas a propietarios vía correo electrónico.
-* Cierra sesión.
+El siguiente proceso describe cómo cada tipo de usuario interactúa con el **Sistema de Gestión Residencial**.
 
-_Propietario del Apartamento:_
-* Inicia sesión en la app con sus credenciales.
-* Visualiza la factura mensual en su perfil.
-* Descarga o recibe la factura por correo electrónico.
-* Consulta reportes financieros del conjunto.
-* Cierra sesión.
+---
 
-_Personal del conjunto :_
-* Inicia sesión en la app.
-* Consulta su horario de trabajo.
-* Solicita permisos o reporta incapacidades.
-* Recibe notificaciones sobre cambios en turnos o tareas.
-* Cierra sesión.
+#### **Administrador del Conjunto**
+1. Inicia sesión en la app con sus credenciales.
+2. Accede al **panel de administración**.
+3. Registra y consulta **mantenimientos programados**.
+4. Administra **horarios y registros del personal**.
+5. Ingresa **ingresos y gastos** en el sistema financiero.
+6. **Genera y envía facturas** a propietarios vía correo electrónico.
+7. Consulta y aprueba **solicitudes de reservas de áreas comunes**.
+8. Revisa y gestiona **quejas y reclamos** de residentes.
+9. Envía **notificaciones y avisos** a la comunidad.
+10. Cierra sesión.
 
+---
 
-### Glosario de términos
+#### **Propietario del Apartamento**
+1. Inicia sesión en la app con sus credenciales.
+2. **Visualiza la factura mensual** en su perfil.
+3. Descarga o recibe la factura por **correo electrónico**.
+4. Realiza **pagos a través de PSE**.
+5. Consulta **reportes financieros** del conjunto.
+6. **Solicita mantenimiento** para su apartamento.
+7. **Reserva áreas comunes** como salones o parques.
+8. Presenta **quejas o sugerencias** a la administración.
+9. Cierra sesión.
+
+---
+
+#### **Personal del Conjunto**
+1. Inicia sesión en la app con sus credenciales.
+2. Consulta su **horario de trabajo** y tareas asignadas.
+3. **Solicita permisos o reporta incapacidades**.
+4. Recibe **notificaciones sobre cambios en turnos o tareas**.
+5. **Registra el estado de mantenimiento** de áreas comunes.
+6. **Reporta incidentes o problemas** en el conjunto.
+7. Cierra sesión.
+---
+
+### 1.5 Glosario de términos
+
+Este glosario define los términos clave utilizados en el desarrollo del **Sistema de Gestión Residencial**.
+
+#### A
+
+- **Administrador del Conjunto**: Persona encargada de gestionar el conjunto residencial, incluyendo la administración financiera, gestión de personal, mantenimiento y comunicación con los residentes.
+- **Área Común**: Espacios compartidos dentro del conjunto residencial, como salones sociales, gimnasios, parques y piscinas.
+
+#### B
+
+- **Backend**: Parte del sistema que maneja la lógica de negocio, la base de datos y la comunicación con el frontend.
+
+#### C
+
+- **Conjunto Residencial**: Comunidad de viviendas bajo una administración común, que comparte reglas, costos y espacios comunes.
+- **Credenciales de Usuario**: Información de autenticación que permite a los usuarios acceder al sistema, generalmente compuesta por un correo electrónico y una contraseña.
+
+#### F
+
+- **Factura Electrónica**: Documento digital que registra una transacción económica, en este caso, el pago de cuotas de mantenimiento por parte de los propietarios.
+
+#### H
+
+- **Hive**: Base de datos NoSQL utilizada en el sistema para almacenar información de manera eficiente y rápida.
+
+#### M
+
+- **Mantenimiento Programado**: Actividad planificada para garantizar el buen estado de las instalaciones y servicios dentro del conjunto residencial.
+
+#### N
+
+- **Notificación**: Mensaje o alerta enviada a los usuarios del sistema para informar sobre eventos importantes, como pagos pendientes o actualizaciones de normativas.
+
+#### P
+
+- **PSE (Pagos Seguros en Línea)**: Plataforma que permite realizar pagos electrónicos de forma segura desde cuentas bancarias.
+- **Personal del Conjunto**: Empleados encargados del mantenimiento, seguridad y limpieza del conjunto residencial.
+- **Propiedad Horizontal**: Régimen legal bajo el cual se rigen conjuntos residenciales, definiendo derechos y deberes de los propietarios y administradores.
+- **Propietario del Apartamento**: Dueño de una vivienda dentro del conjunto residencial, con derecho a participar en la toma de decisiones administrativas.
+
+#### R
+
+- **Reserva de Área Común**: Proceso mediante el cual los residentes pueden agendar el uso de espacios compartidos dentro del conjunto.
+- **Residente**: Persona que habita en el conjunto residencial, ya sea propietario o inquilino.
+
+#### S
+
+- **Scrum**: Metodología ágil utilizada en el desarrollo del sistema, basada en ciclos de trabajo iterativos y mejora continua.
+- **Sistema de Gestión Residencial**: Plataforma digital diseñada para facilitar la administración de conjuntos residenciales, integrando pagos, reservas, mantenimiento y comunicación.
+
+#### T
+
+- **Turnos de Trabajo**: Horarios asignados al personal del conjunto para realizar sus funciones de mantenimiento, seguridad y limpieza.
 
 
 ## Sección 2. Determinación de necesidades
