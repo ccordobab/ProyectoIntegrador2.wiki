@@ -1,5 +1,3 @@
-# SPRINT 0
-
 ##  1. Generalidades del proyecto
 
 ### 1.1 Descripción del Problema y su Solución Software
