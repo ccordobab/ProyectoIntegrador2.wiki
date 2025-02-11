@@ -19,7 +19,7 @@ Se propone una aplicación web y móvil que digitaliza la administración de con
 * Manejo financiero, con seguimiento de ingresos y gastos del conjunto.
 * Automatización del envío de facturas por correo electrónico, facilitando la comunicación con los propietarios.
 
-## 1.2 Personas y Roles del Proyecto
+### 1.2 Personas y Roles del Proyecto
 
 A continuación, se presenta la distribución de roles y responsabilidades del equipo de desarrollo, siguiendo la metodología **Scrum**.
 
@@ -33,33 +33,37 @@ A continuación, se presenta la distribución de roles y responsabilidades del e
 |                        |                           | **QA Tester**               | Asegura la calidad del software mediante pruebas y validaciones. |
 | **Product Owner**      | [product.owner@ejemplo.com] | **Product Owner**           | Define y prioriza las características del producto basándose en las necesidades del usuario. |
 
-### **Explicación de la Distribución**
+#### **Explicación de la Distribución**
 Dado que el equipo es pequeño (solo dos integrantes), cada persona asume múltiples roles para abarcar todas las responsabilidades necesarias en un proyecto **Scrum**. Se ha agregado un **Product Owner** como una entidad separada para enfocarse en la definición del producto, mientras que el equipo técnico se encarga del desarrollo y la arquitectura del sistema.  
 
 Esta estructura permite que el equipo mantenga un flujo de trabajo organizado y alineado con las metodologías ágiles.
 
 
+### 1.3 Público Objetivo y Contexto
 
-### Público objetivo y contexto
+#### **Público Objetivo**
+El sistema está diseñado para facilitar la gestión de conjuntos residenciales y propiedades horizontales. A continuación, se describen los principales actores que interactuarán con la plataforma:
 
-_Usuarios del sistema:_
-* Administrador del Conjunto: Persona encargada de la gestión del conjunto residencial.
-* Propietarios de Apartamentos : Personas que representan en la junta a cada propiedad.
-* Personal del Conjunto: Personas que trabajen en el conjunto residencial como Guardias, personas del mantenimiento, personal del aseo, jardineros, entre otros.
-
-
-_Sistemas de Software y Hardware_
-
-_Software :_
-
-* Backend: Django REST Framework.
-* Frontend: Flutter.
-* Base de datos: MariaDB.
+| **Rol**                     | **Descripción** |
+|-----------------------------|----------------|
+| **Administrador del Conjunto** | Persona encargada de la gestión del conjunto residencial. Se encarga de la administración financiera, gestión de reservas, manejo de quejas y comunicación con los residentes. |
+| **Propietarios de Apartamentos** | Dueños de los apartamentos en el conjunto. Pueden acceder al sistema para realizar pagos, hacer reservas, presentar quejas y participar en decisiones comunitarias. |
+| **Personal del Conjunto** | Empleados encargados del mantenimiento y seguridad del conjunto, como guardias, personal de aseo, jardineros, entre otros. Utilizan el sistema para recibir notificaciones y reportes de mantenimiento. |
+| **Residentes (Inquilinos)** | Personas que viven en el conjunto sin ser propietarios. Pueden interactuar con el sistema para recibir notificaciones, hacer reservas y presentar solicitudes. |
 
 
-_Hardware :_
+#### **Sistemas de Software y Hardware Interactuantes**
+El sistema interactuará con diferentes plataformas y dispositivos para garantizar su funcionamiento óptimo:
 
-* Dispositivos móviles y computadoras: Para acceso de los administradores y propietarios.
+##### **Software**
+- **Backend:** Desarrollado en **Dart**
+- **Frontend:** Aplicación móvil desarrollada con **Flutter**, proporcionando una interfaz moderna y responsiva.
+- **Base de Datos:** Uso de **Hive**, una base de datos ligera y rápida para almacenamiento local sin necesidad de un servidor SQL.
+- **Sistema de Pagos Electrónicos:** Integración con **PSE** para permitir pagos electrónicos directos desde cuentas bancarias.
+
+##### **Hardware**
+- **Dispositivos Móviles:** Smartphones y tablets utilizados por residentes y personal del conjunto.
+- **Computadoras de Administración:** Equipos utilizados por el administrador del conjunto.
 
 
 ### Descripción del proceso de interacción
