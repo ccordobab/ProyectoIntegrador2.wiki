@@ -40,8 +40,8 @@ Desarrollado con **Dart (Backend), Flutter (Frontend) y Hive (Base de Datos)**, 
 ## 👥 Equipo de Desarrollo
 | Nombre | Rol |
 |--------|-----|
-| Danna Mendoza | Scrum Master, Backend Developer |
-| Camilo Cordoba | Arquitecto de Software, Frontend Developer |
+| Danna Mendoza | Scrum Master, Backend Developer y Administrador del Repositorio|
+| Camilo Cordoba | Arquitecto de Software, Frontend Developer y QA Tester |
 
 📌 Para más información, consulta nuestra documentación detallada.  
 
